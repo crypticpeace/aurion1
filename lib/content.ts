@@ -15,7 +15,7 @@ export const site = {
   url: "https://auriondigital.in",
   // Kept for any email link you want to add. Every CTA on the site opens
   // WhatsApp via whatsappHref below. CHECK: replace with the real address.
-  contactHref: "mailto:hello@auriondigital.com",
+  contactHref: "mailto:auriondigitalofficial@gmail.com",
   /** WhatsApp number in international format, digits only, no + or spaces. CHECK. */
   whatsapp: "918451957165",
   whatsappMessage: "Hi Aurion Digital, I'd like a quote for digital marketing.",
@@ -30,7 +30,7 @@ export const contact = {
   // Digits only, with country code and no "+" or spaces (wa.me format)
   whatsapp: "918451957165",
   phone: "+918451957165",
-  email: "hello@auriondigital.com",
+  email: "auriondigitalofficial@gmail.com",
   address: {
     street: "Swami Vivekanand Road, above Bank of Baroda, Parekh Nagar",
     locality: "Kandivali West",
